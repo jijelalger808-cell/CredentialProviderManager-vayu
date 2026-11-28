@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Material Symbols Outlined: passkey (24dp), Apache-2.0.
+     Converted from the original Kotlin vector, recolored and centered for an adaptive icon.
+     See assets/licenses/material-symbols-NOTICE.txt.
+     The 45.6dp glyph fits within the central 66dp adaptive-icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="2.4"
+        android:scaleY="2.4"
+        android:translateX="24"
+        android:translateY="21.6">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M3,20 V17.2 Q3,16.35,3.44,15.64 Q3.88,14.93,4.6,14.55 Q6.15,13.77,7.75,13.39 T11,13 q0.5,0,1,0.04 t1,0.11 q-0.1,1.45,0.53,2.74 q0.63,1.29,1.83,2.11 v2 H3 Z m16,3 L17.5,21.5 V16.85 Q16.4,16.52,15.7,15.61 T15,13.5 q0,-1.45,1.03,-2.48 T18.5,10 t2.48,1.02 T22,13.5 q0,1.13,-0.64,2 t-1.61,1.25 L21,18 l-1.5,1.5 L21,21 l-2,2 Z M11,12 Q9.35,12,8.18,10.83 T7,8 T8.18,5.18 T11,4 t2.83,1.18 T15,8 t-1.17,2.82 T11,12 Z m8.21,1.71 Q19.5,13.43,19.5,13 T19.21,12.29 T18.5,12 t-0.71,0.29 T17.5,13 t0.29,0.71 T18.5,14 t0.71,-0.29 Z" />
+    </group>
+</vector>

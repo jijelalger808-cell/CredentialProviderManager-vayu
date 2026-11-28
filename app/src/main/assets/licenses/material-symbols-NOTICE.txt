@@ -1,0 +1,8 @@
+Material Symbols Outlined: passkey (24dp)
+Source: https://fonts.gstatic.com/render/v1/Material+Symbols+Outlined/24dp/passkey.kt
+Upstream: https://github.com/google/material-design-icons
+License: Apache License 2.0 (see material-symbols-LICENSE.txt).
+
+Modifications: converted the Kotlin ImageVector path to Android VectorDrawable XML,
+changed its fill to white, and scaled/centered it on a blue adaptive-icon background.
+The foreground is also used as the monochrome layer for themed launcher icons.
